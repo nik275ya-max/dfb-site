@@ -402,6 +402,42 @@ img { display: block; max-width: 100%; }
 .step h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
 .step p { color: var(--text-dim); font-size: 14.5px; }
 
+/* --- Mechanic --- */
+.mechanic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.mechanic-card {
+  background: linear-gradient(180deg, var(--bg-3), var(--bg-2));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+.mechanic-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(249, 115, 22, 0.4);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.mechanic-num {
+  font-family: var(--mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-2);
+  background: rgba(249, 115, 22, 0.12);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.mechanic-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.mechanic-card p { color: var(--text-dim); font-size: 14.5px; }
+
 /* --- Gallery --- */
 .gallery {
   display: grid;
@@ -510,6 +546,7 @@ img { display: block; max-width: 100%; }
 .code-block .t { color: #61afef; }
 .code-block .n { color: #d19a66; }
 .code-block .s { color: #98c379; }
+.code-block .c { color: #5c6370; font-style: italic; }
 
 .tech-tags {
   display: flex;
@@ -626,6 +663,7 @@ img { display: block; max-width: 100%; }
   .hero-inner { grid-template-columns: 1fr; gap: 80px; }
   .hero-visual { order: -1; margin-top: 20px; }
   .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .mechanic-grid { grid-template-columns: repeat(2, 1fr); }
   .steps { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .about-inner { grid-template-columns: 1fr; gap: 44px; }
@@ -656,6 +694,7 @@ img { display: block; max-width: 100%; }
   .hero { padding-top: 90px; }
   .hero-stats { gap: 18px; }
   .features-grid { grid-template-columns: 1fr; }
+  .mechanic-grid { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: 1fr; }
   .float-chip { display: none; }
   .footer-inner { grid-template-columns: 1fr; gap: 26px; }

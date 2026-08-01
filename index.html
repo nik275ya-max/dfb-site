@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DFB — Digital Force Bag | Тренировка скоростного запоминания</title>
-  <meta name="description" content="DFB (ForceNotes) — мобильное приложение для тренировки скоростного запоминания. Два свайпа по рабочему столу телефона — и форсируемое слово на нужной позиции списка из 100 слов.">
+  <title>ForceNotes — фокус «чтение мыслей» на смартфоне | DFB</title>
+  <meta name="description" content="ForceNotes (DFB — Digital Force Bag) — приложение для фокусника. Эмулирует рабочий стол Android и позволяет исполнить классический фокус «чтение мыслей»: зритель называет число от 1 до 100, а под ним в заметках оказывается слово-предсказание.">
   <link rel="icon" type="image/png" href="assets/icons/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,10 +21,10 @@
         <span class="logo-text">ForceNotes</span>
       </a>
       <nav class="nav" id="nav">
+        <a href="#how-it-works">Как проходит фокус</a>
+        <a href="#mechanic">Как это устроено</a>
         <a href="#features">Возможности</a>
-        <a href="#how-it-works">Как это работает</a>
         <a href="#screenshots">Скриншоты</a>
-        <a href="#about">О приложении</a>
         <a href="#download" class="nav-cta">Скачать</a>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
@@ -39,37 +39,113 @@
     <div class="container hero-inner">
       <div class="hero-copy">
         <p class="hero-kicker">
-          <span class="dot"></span> Мемори-спорт · скоростное запоминание
+          <span class="dot"></span> Фокус для фокусника · чтение мыслей
         </p>
         <h1 class="hero-title">
-          Назови слово<br>под любым номером <span class="accent">мгновенно</span>
+          Зритель называет число —<br>вы «читаете» его <span class="accent">мысли</span>
         </h1>
         <p class="hero-sub">
-          <strong>DFB — Digital Force Bag</strong> (ForceNotes) превращает обычный
-          рабочий стол телефона в тренажёр памяти. Два свайпа по экрану задают число
-          от 1 до 99 — приложение показывает форсируемое слово на этой позиции
-          в списке из 100 слов.
+          <strong>ForceNotes</strong> (DFB — Digital Force Bag) — приложение для фокусника.
+          Оно эмулирует рабочий стол Android с тремя экранами и позволяет исполнить
+          классический фокус «чтение мыслей»: зритель называет число от 1 до 100,
+          и под этим номером в «Заметках» оказывается слово, которое вы предсказали
+          заранее.
         </p>
         <div class="hero-actions">
           <a href="https://github.com/nik275ya-max/dfb" target="_blank" rel="noopener" class="btn btn-primary">
             Открыть на GitHub
           </a>
-          <a href="#screenshots" class="btn btn-ghost">Смотреть скриншоты</a>
+          <a href="#how-it-works" class="btn btn-ghost">Как проходит фокус</a>
         </div>
         <ul class="hero-stats">
-          <li><span>2</span> свайпа — число 1–99</li>
-          <li><span>100</span> слов в списке</li>
-          <li><span>3</span> готовых списка</li>
+          <li><span>3</span> экрана рабочего стола</li>
+          <li><span>1–100</span> любое число зрителя</li>
+          <li><span>3</span> готовых списка + свои</li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="phone">
           <div class="phone-notch"></div>
-          <img src="assets/screens/screen-1.jpg" alt="Главный экран DFB" loading="eager">
-          <div class="phone-caption">Рабочий стол · свайп = десятки</div>
+          <img src="assets/screens/screen-1.jpg" alt="Рабочий стол ForceNotes" loading="eager">
+          <div class="phone-caption">Рабочий стол · 9 иконок · свайп = десятки</div>
         </div>
-        <div class="float-chip chip-1">Свайп → выбор десятков</div>
-        <div class="float-chip chip-2">Форсируемое слово: «ФОРС»</div>
+        <div class="float-chip chip-1">Свайп с позиции → десятки</div>
+        <div class="float-chip chip-2">Вибрация — число распознано</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How the trick goes ===== -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">Как проходит фокус</h2>
+      <p class="section-sub">Пять шагов — и у зрителя ощущение настоящего чтения мыслей.</p>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">01</div>
+          <h3>Конверт с предсказанием</h3>
+          <p>Покажите зрителям «Заметки» со списком слов и отдайте конверт с предсказанием. Слово в конверте — это «форсируемое слово» выбранного списка.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">02</div>
+          <h3>Число от 1 до 100</h3>
+          <p>Попросите зрителя назвать любое число. Например — 54. Вы его заранее «не знаете», но телефон всё рассчитает.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">03</div>
+          <h3>Два свайпа</h3>
+          <p>На первом экране свайпните с иконки-позиции десятков (5-я иконка), на втором — с позиции единиц (4-я иконка). Так собирается число 54.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">04</div>
+          <h3>Вибрация-подтверждение</h3>
+          <p>Короткая вибрация после второго экрана означает, что система распознала число и поставила слово-предсказание на нужную позицию.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">05</div>
+          <h3>Развязка</h3>
+          <p>Откройте «Заметки», выберите список. Под номером зрителя стоит слово из конверта. Вскрываем конверт — полное совпадение!</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== How the mechanic works ===== -->
+  <section class="section section-alt" id="mechanic">
+    <div class="container">
+      <h2 class="section-title">Как это устроено</h2>
+      <p class="section-sub">Секрет простой: телефон «понимает» число зрителя по тому, с какой иконки вы свайпнули.</p>
+      <div class="mechanic-grid">
+        <div class="mechanic-card">
+          <div class="mechanic-num">A</div>
+          <h3>9 иконок = 9 позиций</h3>
+          <p>На каждом экране сетка 3×3. Иконки считаются сверху вниз, слева направо: верхний ряд — 1, 2, 3, средний — 4, 5, 6, нижний — 7, 8, 9.</p>
+        </div>
+        <div class="mechanic-card">
+          <div class="mechanic-num">B</div>
+          <h3>Первый экран — десятки</h3>
+          <p>Свайп с позиции 5 на первом экране задаёт десятки: 50 + … Для числа 54 начинайте жест именно с 5-й иконки.</p>
+        </div>
+        <div class="mechanic-card">
+          <div class="mechanic-num">C</div>
+          <h3>Второй экран — единицы</h3>
+          <p>Аналогично на втором экране: свайп с 4-й иконки даёт единицы. Получается 54 — ровно то число, что назвал зритель.</p>
+        </div>
+        <div class="mechanic-card">
+          <div class="mechanic-num">D</div>
+          <h3>Числа без десятков</h3>
+          <p>Если зритель назвал число до 10 (например, 9) — просто свайпните первый раз с любой позиции выше сетки иконок.</p>
+        </div>
+        <div class="mechanic-card">
+          <div class="mechanic-num">E</div>
+          <h3>Вибрация = готово</h3>
+          <p>После второго свайпа телефон коротко вибрирует, если число распознано корректно. Это скрытый сигнал, что можно открывать «Заметки».</p>
+        </div>
+        <div class="mechanic-card">
+          <div class="mechanic-num">F</div>
+          <h3>Слово-предсказание</h3>
+          <p>Под собранным номером в выбранном списке появляется «форсируемое слово». Выберите список, чьё форсируемое слово совпадает с конвертом.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -78,110 +154,87 @@
   <section class="section" id="features">
     <div class="container">
       <h2 class="section-title">Возможности</h2>
-      <p class="section-sub">Всё, что нужно для ежедневной тренировки памяти — без отвлекающих приложений и рекламы.</p>
+      <p class="section-sub">Всё для подготовки и проведения фокуса — без интернета и аккаунтов.</p>
       <div class="features-grid">
         <article class="feature-card">
-          <div class="feature-icon" style="--ic:#0088CC">↔</div>
-          <h3>Выбор числа свайпами</h3>
-          <p>Рабочий стол с двумя экранами иконок. Свайп на первом экране задаёт десятки, на втором — единицы. Число от 1 до 99 собирается так же, как вы набираете его на настоящем телефоне.</p>
-        </article>
-        <article class="feature-card">
           <div class="feature-icon" style="--ic:#F97316">★</div>
-          <h3>Форсируемое слово</h3>
-          <p>У каждого списка есть «форсируемое слово». Выберите номер — и оно появится на этой позиции. Ключевой приём мемори-спорта для закрепления связи «номер → слово».</p>
+          <h3>Слово-предсказание</h3>
+          <p>В настройках каждого списка задаётся «форсируемое слово» — то самое, что появится под номером зрителя и совпадёт с конвертом.</p>
         </article>
         <article class="feature-card">
-          <div class="feature-icon" style="--ic:#22c55e">☰</div>
-          <h3>Списки на 100 слов</h3>
-          <p>Три готовых списка: «Животные», «Города» и «Профессии». Каждый содержит ровно 100 слов — стандарт дисциплины для тренировок на скорость.</p>
+          <div class="feature-icon" style="--ic:#0088CC">☰</div>
+          <h3>Готовые списки</h3>
+          <p>Три списка по 100 слов: «Животные», «Города» и «Профессии». Открыли, настроили форсируемое слово — и готово к выступлению.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon" style="--ic:#a78bfa">✎</div>
-          <h3>Свои списки</h3>
-          <p>Создавайте, редактируйте и удаляйте собственные списки слов. Задавайте названия, наполнение и форсируемое слово под свои задачи.</p>
+          <h3>Свои списки и слова</h3>
+          <p>Создавайте и сохраняйте собственные списки: свои слова, свои предсказания. Ограничений по количеству нет.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon" style="--ic:#f59e0b">🖼</div>
-          <h3>Свой фон рабочего стола</h3>
-          <p>Выберите любое изображение из галереи устройства — оно станет фоном псевдо-рабочего стола. Полная имитация привычного телефона.</p>
+          <h3>Свой фон экранов</h3>
+          <p>Меняйте фон рабочих экранов на любое изображение из галереи. Фон приложения «Заметки» остаётся фирменным — как и задумано.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon" style="--ic:#38bdf8">◌</div>
           <h3>Тактильная отдача</h3>
-          <p>Вибрация при сборке числа подтверждает выбор и делает тренировку естественнее — как нажатие на клавишу настоящего устройства.</p>
+          <p>Короткая вибрация подтверждает, что число распознано. Скрытый сигнал для фокусника — незаметный для зрителя.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#22c55e">🔒</div>
+          <h3>Полная автономность</h3>
+          <p>Все данные хранятся локально на устройстве. Никаких облаков и серверов — приложение работает даже в режиме полёта.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ===== How it works ===== -->
-  <section class="section section-alt" id="how-it-works">
-    <div class="container">
-      <h2 class="section-title">Как это работает</h2>
-      <p class="section-sub">Три шага — и вы тренируете мгновенное вспоминание слов по номеру.</p>
-      <ol class="steps">
-        <li class="step">
-          <div class="step-num">01</div>
-          <h3>Свайп — десятки</h3>
-          <p>На первом экране рабочего стола проведите пальцем горизонтально по любой иконке. Позиция задаёт десятки (1–9).</p>
-        </li>
-        <li class="step">
-          <div class="step-num">02</div>
-          <h3>Свайп — единицы</h3>
-          <p>Перелистните на второй экран и сделайте второй свайп. Теперь у вас есть полное число — например, 42.</p>
-        </li>
-        <li class="step">
-          <div class="step-num">03</div>
-          <h3>Откройте Заметки</h3>
-          <p>В списке из 100 слов на выбранной позиции появится форсируемое слово. Проверьте себя: какое слово было там до этого?</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
   <!-- ===== Screenshots ===== -->
-  <section class="section" id="screenshots">
+  <section class="section section-alt" id="screenshots">
     <div class="container">
       <h2 class="section-title">Скриншоты</h2>
-      <p class="section-sub">Интерфейс в тёмной теме: рабочий стол, выбор числа и заметки.</p>
+      <p class="section-sub">Тёмная тема, три экрана рабочего стола и «Заметки» с предсказанием.</p>
       <div class="gallery" id="gallery">
-        <button class="gallery-item phone-frame" data-full="assets/screens/screen-1.jpg" data-caption="Рабочий стол — экран десятков" aria-label="Открыть скриншот 1">
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-1.jpg" data-caption="Рабочий стол — экран десятков: свайп с иконки задаёт десятки" aria-label="Открыть скриншот 1">
           <img src="assets/screens/screen-1.jpg" alt="Рабочий стол: экран десятков" loading="lazy">
         </button>
-        <button class="gallery-item phone-frame" data-full="assets/screens/screen-2.jpg" data-caption="Рабочий стол — экран единиц" aria-label="Открыть скриншот 2">
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-2.jpg" data-caption="Рабочий стол — экран единиц: свайп с иконки задаёт единицы" aria-label="Открыть скриншот 2">
           <img src="assets/screens/screen-2.jpg" alt="Рабочий стол: экран единиц" loading="lazy">
         </button>
-        <button class="gallery-item phone-frame" data-full="assets/screens/screen-3.jpg" data-caption="Экран приложений и заметок" aria-label="Открыть скриншот 3">
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-3.jpg" data-caption="Экран приложений — здесь живут «Заметки»" aria-label="Открыть скриншот 3">
           <img src="assets/screens/screen-3.jpg" alt="Экран приложений и заметок" loading="lazy">
         </button>
-        <button class="gallery-item phone-frame" data-full="assets/screens/screen-4.jpg" data-caption="Список слов с форсируемым словом" aria-label="Открыть скриншот 4">
-          <img src="assets/screens/screen-4.jpg" alt="Список слов с форсируемым словом" loading="lazy">
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-4.jpg" data-caption="«Заметки» — слово-предсказание под номером зрителя" aria-label="Открыть скриншот 4">
+          <img src="assets/screens/screen-4.jpg" alt="Заметки: слово-предсказание под номером" loading="lazy">
         </button>
       </div>
     </div>
   </section>
 
   <!-- ===== About ===== -->
-  <section class="section section-alt" id="about">
+  <section class="section" id="about">
     <div class="container about-inner">
       <div class="about-copy">
         <h2 class="section-title">О приложении</h2>
         <p>
-          <strong>DFB (Digital Force Bag)</strong> — приложение-тренажёр для спортсменов
-          памяти. Идея проста: список из 100 слов нужно запомнить настолько хорошо,
-          чтобы мгновенно называть слово по любому номеру. Выбор случайного номера
-          выполняется «естественно» — двумя свайпами по иконкам рабочего стола,
-          без визуального счётчика и отвлекающих элементов.
+          <strong>ForceNotes</strong> (полное название <strong>DFB — Digital Force Bag</strong>)
+          — это приложение заметок, созданное специально для фокусника. Оно эмулирует
+          три экрана рабочего стола Android: зритель видит обычный телефон с иконками
+          приложений, а за третьим экраном спрятано «секретное» приложение «Заметки».
         </p>
         <p>
-          Собранное число сохраняется, а на этой позиции в списке появляется
-          <strong>форсируемое слово</strong> — ваш якорь для проверки и закрепления.
-          Все данные хранятся локально на устройстве: никаких аккаунтов и облаков.
+          В настройках «Заметок» фокусник задаёт <strong>форсируемое слово</strong> —
+          то, которое он «предскажет» зрителям. Два свайпа по рабочему столу (с позиций
+          десятков и единиц) сообщают системе число зрителя, короткая вибрация
+          подтверждает распознавание, и под этим номером в списке оказывается
+          слово-предсказание.
         </p>
         <ul class="about-list">
+          <li>Классический фокус «чтение мыслей» на обычном смартфоне</li>
           <li>Тёмная тема, портретная ориентация</li>
-          <li>Flutter · работает на Android, iOS, desktop и web</li>
-          <li>100% автономно — данные только на устройстве</li>
+          <li>Flutter · Android, iOS, desktop и web</li>
+          <li>Работает офлайн — данные только на устройстве</li>
         </ul>
       </div>
       <div class="about-codes">
@@ -194,7 +247,7 @@
   <span class="k">final</span> <span class="t">String</span> id;
   <span class="t">String</span> name;
   <span class="t">List</span>&lt;<span class="t">String</span>&gt; words;
-  <span class="t">String</span> forcedWord;
+  <span class="t">String</span> forcedWord; <span class="c">// слово-предсказание</span>
 
   <span class="t">String</span> getWord(<span class="k">int</span> position) {
     <span class="k">if</span> (words.isEmpty || position &lt; <span class="n">1</span>)
@@ -213,8 +266,8 @@
   <!-- ===== Download ===== -->
   <section class="section cta" id="download">
     <div class="container cta-inner">
-      <h2 class="cta-title">Начните тренировать память</h2>
-      <p class="cta-sub">Исходный код открыт на GitHub. Соберите приложение из исходников или задайте вопрос автору.</p>
+      <h2 class="cta-title">Готовьте фокус — и удивляйте</h2>
+      <p class="cta-sub">Исходный код открыт на GitHub. Соберите приложение из исходников или напишите автору за деталями.</p>
       <div class="cta-actions">
         <a href="https://github.com/nik275ya-max/dfb" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Репозиторий на GitHub</a>
         <a href="https://t.me/magic_tec" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Автор в Telegram</a>
@@ -227,11 +280,12 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="logo-mark">DFB</span>
-        <p>Digital Force Bag · ForceNotes — тренажёр скоростного запоминания.</p>
+        <p>Digital Force Bag · ForceNotes — приложение для фокуса «чтение мыслей».</p>
       </div>
       <nav class="footer-nav">
+        <a href="#how-it-works">Как проходит фокус</a>
+        <a href="#mechanic">Как это устроено</a>
         <a href="#features">Возможности</a>
-        <a href="#how-it-works">Как это работает</a>
         <a href="#screenshots">Скриншоты</a>
         <a href="#about">О приложении</a>
       </nav>
@@ -241,7 +295,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© <span id="year"></span> DFB · ForceNotes. Сделано с любовью к памяти.</span>
+      <span>© <span id="year"></span> DFB · ForceNotes. Сделано с любовью к фокусам.</span>
       <a href="#top">Наверх ↑</a>
     </div>
   </footer>
