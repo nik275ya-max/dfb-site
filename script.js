@@ -1,4 +1,4 @@
-/* DFB · ForceNotes — landing page interactions */
+/* ForceNotes — landing page interactions */
 
 document.addEventListener('DOMContentLoaded', () => {
   // Year in footer
@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function openLightbox(src, caption) {
     lightboxImg.src = src;
-    lightboxImg.alt = caption || 'Скриншот DFB';
+    lightboxImg.alt = caption || 'Скриншот ForceNotes';
     lightboxCaption.textContent = caption || '';
     lightbox.hidden = false;
     document.body.style.overflow = 'hidden';
