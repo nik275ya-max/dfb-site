@@ -1,0 +1,14 @@
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local server logs
+*.log
+
+# Node (if any tooling is added later)
+node_modules/

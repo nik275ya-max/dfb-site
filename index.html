@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DFB — Digital Force Bag | Тренировка скоростного запоминания</title>
+  <meta name="description" content="DFB (ForceNotes) — мобильное приложение для тренировки скоростного запоминания. Два свайпа по рабочему столу телефона — и форсируемое слово на нужной позиции списка из 100 слов.">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">DFB</span>
+        <span class="logo-text">ForceNotes</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#features">Возможности</a>
+        <a href="#how-it-works">Как это работает</a>
+        <a href="#screenshots">Скриншоты</a>
+        <a href="#about">О приложении</a>
+        <a href="#download" class="nav-cta">Скачать</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">
+          <span class="dot"></span> Мемори-спорт · скоростное запоминание
+        </p>
+        <h1 class="hero-title">
+          Назови слово<br>под любым номером <span class="accent">мгновенно</span>
+        </h1>
+        <p class="hero-sub">
+          <strong>DFB — Digital Force Bag</strong> (ForceNotes) превращает обычный
+          рабочий стол телефона в тренажёр памяти. Два свайпа по экрану задают число
+          от 1 до 99 — приложение показывает форсируемое слово на этой позиции
+          в списке из 100 слов.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/nik275ya-max/dfb" target="_blank" rel="noopener" class="btn btn-primary">
+            Открыть на GitHub
+          </a>
+          <a href="#screenshots" class="btn btn-ghost">Смотреть скриншоты</a>
+        </div>
+        <ul class="hero-stats">
+          <li><span>2</span> свайпа — число 1–99</li>
+          <li><span>100</span> слов в списке</li>
+          <li><span>3</span> готовых списка</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <img src="assets/screens/screen-1.jpg" alt="Главный экран DFB" loading="eager">
+          <div class="phone-caption">Рабочий стол · свайп = десятки</div>
+        </div>
+        <div class="float-chip chip-1">Свайп → выбор десятков</div>
+        <div class="float-chip chip-2">Форсируемое слово: «ФОРС»</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title">Возможности</h2>
+      <p class="section-sub">Всё, что нужно для ежедневной тренировки памяти — без отвлекающих приложений и рекламы.</p>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#0088CC">↔</div>
+          <h3>Выбор числа свайпами</h3>
+          <p>Рабочий стол с двумя экранами иконок. Свайп на первом экране задаёт десятки, на втором — единицы. Число от 1 до 99 собирается так же, как вы набираете его на настоящем телефоне.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#F97316">★</div>
+          <h3>Форсируемое слово</h3>
+          <p>У каждого списка есть «форсируемое слово». Выберите номер — и оно появится на этой позиции. Ключевой приём мемори-спорта для закрепления связи «номер → слово».</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#22c55e">☰</div>
+          <h3>Списки на 100 слов</h3>
+          <p>Три готовых списка: «Животные», «Города» и «Профессии». Каждый содержит ровно 100 слов — стандарт дисциплины для тренировок на скорость.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#a78bfa">✎</div>
+          <h3>Свои списки</h3>
+          <p>Создавайте, редактируйте и удаляйте собственные списки слов. Задавайте названия, наполнение и форсируемое слово под свои задачи.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#f59e0b">🖼</div>
+          <h3>Свой фон рабочего стола</h3>
+          <p>Выберите любое изображение из галереи устройства — оно станет фоном псевдо-рабочего стола. Полная имитация привычного телефона.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" style="--ic:#38bdf8">◌</div>
+          <h3>Тактильная отдача</h3>
+          <p>Вибрация при сборке числа подтверждает выбор и делает тренировку естественнее — как нажатие на клавишу настоящего устройства.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">Как это работает</h2>
+      <p class="section-sub">Три шага — и вы тренируете мгновенное вспоминание слов по номеру.</p>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">01</div>
+          <h3>Свайп — десятки</h3>
+          <p>На первом экране рабочего стола проведите пальцем горизонтально по любой иконке. Позиция задаёт десятки (1–9).</p>
+        </li>
+        <li class="step">
+          <div class="step-num">02</div>
+          <h3>Свайп — единицы</h3>
+          <p>Перелистните на второй экран и сделайте второй свайп. Теперь у вас есть полное число — например, 42.</p>
+        </li>
+        <li class="step">
+          <div class="step-num">03</div>
+          <h3>Откройте Заметки</h3>
+          <p>В списке из 100 слов на выбранной позиции появится форсируемое слово. Проверьте себя: какое слово было там до этого?</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Screenshots ===== -->
+  <section class="section" id="screenshots">
+    <div class="container">
+      <h2 class="section-title">Скриншоты</h2>
+      <p class="section-sub">Интерфейс в тёмной теме: рабочий стол, выбор числа и заметки.</p>
+      <div class="gallery" id="gallery">
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-1.jpg" data-caption="Рабочий стол — экран десятков" aria-label="Открыть скриншот 1">
+          <img src="assets/screens/screen-1.jpg" alt="Рабочий стол: экран десятков" loading="lazy">
+        </button>
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-2.jpg" data-caption="Рабочий стол — экран единиц" aria-label="Открыть скриншот 2">
+          <img src="assets/screens/screen-2.jpg" alt="Рабочий стол: экран единиц" loading="lazy">
+        </button>
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-3.jpg" data-caption="Экран приложений и заметок" aria-label="Открыть скриншот 3">
+          <img src="assets/screens/screen-3.jpg" alt="Экран приложений и заметок" loading="lazy">
+        </button>
+        <button class="gallery-item phone-frame" data-full="assets/screens/screen-4.jpg" data-caption="Список слов с форсируемым словом" aria-label="Открыть скриншот 4">
+          <img src="assets/screens/screen-4.jpg" alt="Список слов с форсируемым словом" loading="lazy">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section section-alt" id="about">
+    <div class="container about-inner">
+      <div class="about-copy">
+        <h2 class="section-title">О приложении</h2>
+        <p>
+          <strong>DFB (Digital Force Bag)</strong> — приложение-тренажёр для спортсменов
+          памяти. Идея проста: список из 100 слов нужно запомнить настолько хорошо,
+          чтобы мгновенно называть слово по любому номеру. Выбор случайного номера
+          выполняется «естественно» — двумя свайпами по иконкам рабочего стола,
+          без визуального счётчика и отвлекающих элементов.
+        </p>
+        <p>
+          Собранное число сохраняется, а на этой позиции в списке появляется
+          <strong>форсируемое слово</strong> — ваш якорь для проверки и закрепления.
+          Все данные хранятся локально на устройстве: никаких аккаунтов и облаков.
+        </p>
+        <ul class="about-list">
+          <li>Тёмная тема, портретная ориентация</li>
+          <li>Flutter · работает на Android, iOS, desktop и web</li>
+          <li>100% автономно — данные только на устройстве</li>
+        </ul>
+      </div>
+      <div class="about-codes">
+        <div class="code-block">
+          <div class="code-head">
+            <span class="code-dot red"></span><span class="code-dot yellow"></span><span class="code-dot green"></span>
+            <span class="code-file">force_list.dart</span>
+          </div>
+          <pre><code><span class="k">class</span> <span class="t">ForceList</span> {
+  <span class="k">final</span> <span class="t">String</span> id;
+  <span class="t">String</span> name;
+  <span class="t">List</span>&lt;<span class="t">String</span>&gt; words;
+  <span class="t">String</span> forcedWord;
+
+  <span class="t">String</span> getWord(<span class="k">int</span> position) {
+    <span class="k">if</span> (words.isEmpty || position &lt; <span class="n">1</span>)
+      <span class="k">return</span> <span class="s">'—'</span>;
+    <span class="k">return</span> words[(position - <span class="n">1</span>) % words.length];
+  }
+}</code></pre>
+        </div>
+        <div class="tech-tags">
+          <span>Flutter</span><span>Dart</span><span>SharedPreferences</span><span>Vibration</span><span>Image Picker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Download ===== -->
+  <section class="section cta" id="download">
+    <div class="container cta-inner">
+      <h2 class="cta-title">Начните тренировать память</h2>
+      <p class="cta-sub">Исходный код открыт на GitHub. Соберите приложение из исходников или задайте вопрос автору.</p>
+      <div class="cta-actions">
+        <a href="https://github.com/nik275ya-max/dfb" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Репозиторий на GitHub</a>
+        <a href="https://t.me/magic_tec" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Автор в Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">DFB</span>
+        <p>Digital Force Bag · ForceNotes — тренажёр скоростного запоминания.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#features">Возможности</a>
+        <a href="#how-it-works">Как это работает</a>
+        <a href="#screenshots">Скриншоты</a>
+        <a href="#about">О приложении</a>
+      </nav>
+      <div class="footer-links">
+        <a href="https://github.com/nik275ya-max/dfb" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/magic_tec" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> DFB · ForceNotes. Сделано с любовью к памяти.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр скриншота" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
